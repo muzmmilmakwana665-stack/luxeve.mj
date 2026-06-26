@@ -1,0 +1,6 @@
+{
+  "name": "luxeve.MJ",
+  "description": "Premium Print-on-Demand t-shirt e-commerce and custom design app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
